@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@font-face
+{
+    font-family: 'Nunito-Regular';
+    font-weight: 500;
+    src: url('/font/Nunito/Nunito-Regular.ttf') format('opentype');
+  }
+  @font-face
+{
+    font-family: 'Nunito-Bold';
+    font-weight: 500;
+    src: url('/font/Nunito/Nunito-Bold.ttf') format('opentype');
+  }
+
+  @font-face
+{
+    font-family: 'Nunito-ExtraBold';
+    font-weight: 500;
+    src: url('/font/Nunito/Nunito-ExtraBold.ttf') format('opentype');
+  }
+
+  @font-face
+{
+    font-family: 'Nunito-SemiBold';
+    font-weight: 500;
+    src: url('/font/Nunito/Nunito-SemiBold.ttf') format('opentype');
+  }
+
+.font-Nunito-Regular
+{
+    font-family: 'Nunito-Regular', sans-serif;
+}
+
+.font-Nunito-Bold
+{
+    font-family: 'Nunito-Bold', sans-serif;
+}
+
+.font-Nunito-ExtraBold
+{
+    font-family: 'Nunito-ExtraBold', sans-serif;
+}
+
+.font-Nunito-SemiBold
+{
+    font-family: 'Nunito-SemiBold', sans-serif;
+}
